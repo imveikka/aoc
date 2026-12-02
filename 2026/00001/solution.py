@@ -1,7 +1,3 @@
-# The code assumes that the both waypoints and the program is
-# found from the input file, separated by new line.
-
-from os import read
 from sys import argv
 from itertools import cycle
 from collections import Counter
